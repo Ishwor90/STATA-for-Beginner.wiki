@@ -1,0 +1,1 @@
+Welcome to the STATA-for-Beginner wiki! This aims to Teach STATA from the basic to advance for free.
